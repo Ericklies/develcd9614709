@@ -1,0 +1,4 @@
+métrica,valor
+"RMSE_train (muestra 1 M, modelo 12-26)",0.6128715837123057
+RMSE_valid 27-33 (modelo 12-26),0.5643588048870153
+RMSE mes 33 · backtest reentrenado 12-32,0.6222207515275964

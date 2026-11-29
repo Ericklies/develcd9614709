@@ -2,6 +2,7 @@ ipython
 ipykernel
 jupyterlab
 kagglehub
+lightgbm
 loguru
 matplotlib
 mkdocs

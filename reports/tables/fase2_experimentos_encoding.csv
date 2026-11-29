@@ -1,0 +1,5 @@
+encoding,modelo,RMSE_valid
+ordinal,Ridge,0.6653227260561281
+ordinal,HistGB,0.571863859067392
+target,Ridge,0.7701662177928219
+target,HistGB,0.6164547296491887

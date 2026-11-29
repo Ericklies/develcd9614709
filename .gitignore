@@ -192,3 +192,16 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+# Fase 2: artefactos de modelado (se regeneran con los notebooks 03-05)
+*.pkl
+models/*
+!models/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+outputs/*
+!outputs/.gitkeep
+.env
+.venv/
+kaggle.json
+# Archivos temporales de Office
+~$*

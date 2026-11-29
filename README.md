@@ -32,6 +32,10 @@ python -m eda_predict_future_sales.dataset   # o: make data
 
 Genera `data/processed/monthly_sales.csv` (excluido de git) aplicando el plan de preparación del EDA: limpieza de duplicados y precios inválidos, consolidación de tiendas duplicadas (`0→57`, `1→58`, `11→10`), ventas netas mensuales por tienda-producto en una cuadrícula completa con ceros, objetivo `item_cnt_month` recortado a `[0, 20]`, variables de categoría, calendario y precio mediano, y los pares de `test.csv` como bloque 34.
 
+## Fase 2: pipeline de forecasting
+
+Ejecuta en orden, con el kernel del `.venv`, los notebooks `02_feature_exploration`, `03_feature_creation`, `04_model_training_n_tunning` y `05_inference_calculation`. Generan `models/preprocessing_pipeline.pkl`, `models/full_pipeline.pkl` y `outputs/submission.csv`; estos artefactos no se versionan. El resumen de resultados está en `docs/fase2_resumen.md`.
+
 La guía de colaboración está en `docs/pull_screenshots.md`; el procedimiento ampliado está en `docs/procedimiento_actualizacion_repositorio.docx`.
 
 ## Project Organization
