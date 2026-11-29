@@ -22,6 +22,16 @@ Configura KaggleHub con tus credenciales en el equipo local; no las guardes en e
 
 Abre `notebooks/01_exploratory_data_analysis.ipynb` en VS Code o Jupyter y ejecuta las celdas en orden. El notebook genera las figuras en `reports/figures/`. Si los CSV no están presentes, informa que los resultados no se calcularon y no inventa cifras.
 
+## Dataset mensual para forecasting
+
+Con los CSV en `data/raw/`, ejecuta desde la raíz del proyecto:
+
+```powershell
+python -m eda_predict_future_sales.dataset   # o: make data
+```
+
+Genera `data/processed/monthly_sales.csv` (excluido de git) aplicando el plan de preparación del EDA: limpieza de duplicados y precios inválidos, consolidación de tiendas duplicadas (`0→57`, `1→58`, `11→10`), ventas netas mensuales por tienda-producto en una cuadrícula completa con ceros, objetivo `item_cnt_month` recortado a `[0, 20]`, variables de categoría, calendario y precio mediano, y los pares de `test.csv` como bloque 34.
+
 La guía de colaboración está en `docs/pull_screenshots.md`; el procedimiento ampliado está en `docs/procedimiento_actualizacion_repositorio.docx`.
 
 ## Project Organization

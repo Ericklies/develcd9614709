@@ -64,7 +64,7 @@ create_environment:
 ## Make dataset
 .PHONY: data
 data: requirements
-	$(PYTHON_INTERPRETER) eda_predict_future_sales/dataset.py
+	$(PYTHON_INTERPRETER) -m eda_predict_future_sales.dataset
 
 
 #################################################################################
